@@ -22,3 +22,4 @@
 * [[Troubleshooting]]
 * [[FAQ]]
 * [[Credits]]
+* [[Misc]]
