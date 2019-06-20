@@ -41,18 +41,20 @@ definition file (*package.py*) that defines its dependencies, its commands (how 
 configures the environment containing it), and other metadata. For example, the
 following is the package definition file for the popular *requests* python module:
 
-    name = "requests"
+```py
+name = "requests"
 
-    version = "2.8.1"
+version = "2.8.1"
 
-    authors = ["Kenneth Reitz"]
+authors = ["Kenneth Reitz"]
 
-    requires = [
-        "python-2.7+"
-    ]
+requires = [
+  "python-2.7+"
+]
 
-    def commands():
-        env.PYTHONPATH.append("{root}/python")
+def commands():
+  env.PYTHONPATH.append("{root}/python")
+```
 
 This package requires python-2.7 or greater. When used, the 'python' subdirectory
 within its install location is appended to the PYTHONPATH environment variable.
