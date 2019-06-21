@@ -1,4 +1,4 @@
-Rez - Dynamic environment and software versioning framwork
+Rez - Dynamic environment and software versioning framework
 
 * [[Roadmap 2019]]
 
