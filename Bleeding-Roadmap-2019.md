@@ -6,15 +6,8 @@ Notes on where Bleeding Rez is headed for 2019.
 
  Rez is currently too hard to get started with, both in terms of installation and initial use.
 
-- [ ] **Improved adoption** - From 100 to 10,000 users
-- [ ] **Environment-first** - Make builds optional, facilitate versioning of projects and assets
-- [ ] [**Small Company Support**](#small-company) - Expose features relevant to small studios
-- [ ] **Simplified installation process** - With options for advanced users
-- [ ] **Simplified first-time use** - Deprecate rez bind, default package manager or e.g. `python`, no "arch" or "os" implicit packages.
-- [ ] **Opt-in safety** - I.e. allow `rez` and `python` from within Rez context per default
-- [ ] **Example package repository** With e.g. (1) an internal project like pipeline, (2) external project e.g. Python and Maya, (3) a production asset or project, (4) environment override package
-- [ ] **Reference Application/Project Launcher**
-- [ ] **Getting the word out** E.g. Tech-Artists.org, python-inside-maya, 3DWorld
+- [ ] [**Improved adoption**](#adoption) - From 100 to 10,000 users, including extended use for e.g. projects
+- [ ] [**Small studio-first**](#small-company) - Favour features relevant to small studios, with opt-in large studio support
 
 ### Sacrifices
 
@@ -30,6 +23,11 @@ In order to make room for the above, some things has to go. With backwards compa
 
 Continue to support existing users, but prioritise adoption (give existing users reason to upgrade)
 
+- [ ] **Simplified installation process** - With opt-in advanced features
+- [ ] **Simplified first-time use**
+   - Deprecate rez-bind
+   - Default package manager e.g. `rez install scoopz`
+   - Make "arch", "platform" or "os" implicit packages internal and invisible
 - [ ] **Production Configuration Support** - E.g. overrule, cascading overrides
 - [ ] **Asset Versioning Support** - E.g. Maya and Houdini integrations
 - [ ] **First-class plug-in support** - E.g. new sub-commands and build systems, like cmake
@@ -45,6 +43,9 @@ Continue to support existing users, but prioritise adoption (give existing users
 - [ ] **Opt-in Backwards Compatibility** - New features are currently opt-in, switch that around
 	- [ ] make_package_temporarily_writable=False
 	- [ ] disable_rez_1_compatibility=True
+- [ ] **Example package repository** With e.g. (1) an internal project like pipeline, (2) external project e.g. Python and Maya, (3) a production asset or project, (4) environment override package
+- [ ] **Reference Application/Project Launcher**
+- [ ] **Getting the word out** E.g. Tech-Artists.org, python-inside-maya, 3DWorld
 
 <br>
 
@@ -54,3 +55,17 @@ The more people involved, the more process is necessary. Rez is currently too pr
 
 - [ ] Optional Safe-Mode
 - [ ] Overrule Support
+
+### Adoption
+
+Rez is currently solving a number of critical issues.
+
+1. Internal software distribution
+2. Management of external software
+3. Relationships between software
+
+Each of which commonplace amongst studios 100 heads or more. With the right push, it could solve challenges at smaller studios as well.
+
+1. Project configuration
+2. Asset versioning
+3. Asset relationships (i.e. shot building, automation)
