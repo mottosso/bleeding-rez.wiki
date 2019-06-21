@@ -1,4 +1,6 @@
-### Bleeding Rez Horizon
+Notes on where bleeding-rez is headed for 2019.
+
+### High-level
 
 Improved adoption. Rez is currently too hard to get started with, both in terms of installation and initial use.
 
