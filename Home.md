@@ -1,11 +1,18 @@
-[[media/rez_banner_128.png]]
+### Welcome to the Bleeding Rez Wiki!
+
+You are welcome to edit this as you see fit; make new pages, add them to the sidebar, make it yours and help the community make Bleeding Rez great!
+
+<br>
+
+**Table of contents**
 
 - [What Is Rez?](#what-is-rez)
 - [The Basics](#the-basics)
 - [Examples](#examples)
 
+<br>
 
-## What Is Rez?
+### What Is Rez?
 
 Rez is a cross-platform package manager with a difference. Using Rez you can create
 standalone environments configured for a given set of packages. However, unlike many
@@ -34,7 +41,7 @@ all the necessary package dependencies. Any type of software package is supporte
 compiled, python, applications and libraries.
 
 
-## The Basics
+### The Basics
 
 Packages are stored in repositories on disk. Each package has a single concise
 definition file (*package.py*) that defines its dependencies, its commands (how it
@@ -67,7 +74,7 @@ hundreds of packages, often within a few seconds. Resolves can also be saved to 
 and when re-evaluated later will reconstruct the same environment once more.
 
 
-## Examples
+### Examples
 
 This example places the user into a resolved shell containing the requested packages,
 using the [rez-env](https://github.com/nerdvegas/rez/wiki/Command-Line-Tools#rez-env) tool:
