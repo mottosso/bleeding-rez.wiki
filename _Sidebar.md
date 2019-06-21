@@ -1,6 +1,6 @@
-Rez - Dynamic environment and software versioning framework
+Dynamic environment and software versioning framework.
 
-* [[Roadmap 2019]]
+* [[Bleeding Roadmap 2019]]
 
 **Table of Contents**
 
