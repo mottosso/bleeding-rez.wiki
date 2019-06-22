@@ -1,0 +1,2 @@
+- 50-70 mb of memory use on idle, compared to 5-10 mb for `cmd.exe`
+- Support for environment variables greater than 2,000 characters in length
