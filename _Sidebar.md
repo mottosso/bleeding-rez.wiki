@@ -7,6 +7,7 @@ Dynamic environment and software versioning framework.
 * [[Home]]
 * [[Getting Started]]
 * [[Basic Concepts]]
+* [[Shells]]
 * [[Configuring Rez]]
 * [[Package Commands]]
 * [[Package Definition Guide]]
