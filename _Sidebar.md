@@ -27,5 +27,4 @@ Dynamic environment and software versioning framework.
 * [[Command Line Tools]]
 * [[Glossary]]
 * [[Troubleshooting]]
-* [[FAQ]]
 * [[Misc]]
