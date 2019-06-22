@@ -9,6 +9,14 @@ Welcome to the bleeding-rez wiki!
 
 <br>
 
+### Process Tree
+
+Rez runs in a shell like `cmd`, `powershell` and `bash` which spawns a Python process, spawning another shell. Here's what spawning your own Python session from within a Rez context looks like.
+
+![image](https://user-images.githubusercontent.com/2152766/59964221-e6b48780-94f5-11e9-8300-390d0587f5e3.png)
+
+<br>
+
 ### Assets
 
 - Single-digit versions, e.g. `v001`
