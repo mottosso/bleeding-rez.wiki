@@ -28,5 +28,4 @@ Dynamic environment and software versioning framework.
 * [[Glossary]]
 * [[Troubleshooting]]
 * [[FAQ]]
-* [[Credits]]
 * [[Misc]]
