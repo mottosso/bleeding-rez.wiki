@@ -14,13 +14,9 @@ You are welcome to edit this as you see fit; make new pages, add them to the sid
 
 ### What Is Rez?
 
-Rez is a cross-platform package manager with a difference. Using Rez you can create
-standalone environments configured for a given set of packages. However, unlike many
-other package managers, packages are not installed into these standalone environments.
-Instead, all package versions are installed into a central repository, and standalone
-environments reference these existing packages. This means that configured environments
-are lightweight, and very fast to create, often taking just a few seconds to configure
-despite containing hundreds of packages.
+Rez is a dynamic environment management system, like Python's `virtualenv` except packages are shared.
+
+Unlike many other package managers, packages are not installed into standalone environments but rather are installed into a central repository, and standalone environments reference these existing packages. This makes environments lightweight, and very fast to create, often taking just a few seconds to configure despite containing hundreds of packages.
 
 <p align="center">
 <a href="https://github.com/nerdvegas/rez/wiki/media/other_pkg_mgr.png">
