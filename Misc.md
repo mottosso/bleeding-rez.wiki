@@ -1,6 +1,6 @@
 Welcome to the bleeding-rez wiki!
 
-### `alias()` on Windows
+### `alias()` on Windows with `cmd`
 
 - Utilises `doskey`, which works similar to `alias` on Linux
 - Does not work with `rez env -- arbitrary command`
@@ -35,3 +35,15 @@ versions = api.search("maya")
 latest = next(versions)
 api.call("mayapy", context)
 ```
+
+<br>
+
+### Legend
+
+- Repository
+- Package
+- Resource
+- Variant
+- FileSystemPackageResource
+- FileSystemVariantResource
+- Family
