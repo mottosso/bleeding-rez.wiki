@@ -2,11 +2,11 @@ Below you'll find a series of tutorials-by-example of increasing complexity, uti
 
 **Table of contents**
 
-- [1.0 Shortest Possible Example](#1.0-shortest-possible-example)
-- [1.1 Environment Variables](#1.1-environment-variables)
-- [1.2 Environment Paths](#1.2-environment-paths)
-- [1.3 Requirements](#1.3-requirements)
-- [1.4 Payload](#1.4-payload)
+- [1.0 Shortest Possible Example](#10-shortest-possible-example)
+- [1.1 Environment Variables](#11-environment-variables)
+- [1.2 Environment Paths](#12-environment-paths)
+- [1.3 Requirements](#13-requirements)
+- [1.4 Payload](#14-payload)
 
 <br>
 
