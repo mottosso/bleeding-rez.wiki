@@ -4,7 +4,7 @@ Below you'll find a series of tutorials-by-example of increasing complexity, uti
 
 ### 1.0 Shortest possible example
 
-If you are entirely new to Rez, here's the quickest method of creating and using a new package from scratch.
+If you are entirely new to Rez, here's the quickest method of creating and using a new package from scratch. Type (or copy) these lines into your terminal.
 
 ```bash
 mkdir mypackage                           # Name of your Git project
