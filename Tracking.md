@@ -2,9 +2,9 @@ Rez can emit messages to an AMQP-compatible listener such as RabbitMQ whenever a
 
 **Table of contents**
 
-1. Start RabbitMQ
-2. Configure Rez
-3. Profit
+1. [Start RabbitMQ](#start-rabbitmq)
+2. [Configure Rez](#configure-rez)
+3. [Profit](#profit)
 
 <br>
 
