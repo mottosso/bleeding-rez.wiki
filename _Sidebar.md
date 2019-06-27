@@ -19,15 +19,18 @@ Reproducible project environments for Windows, Linux and MacOS, written in and f
 * [[Suites]]
 * [[Building Packages]]
 * [[Environment Variables]]
-* [[The Resolve Graph]]
 * [[Releasing Packages]]
+* [[Command Line Tools]]
+* [[Glossary]]
+* [[Misc]]
+
+**Todo**
+
+* [[The Resolve Graph]]
 * [[Testing Packages]]
 * [[Timestamping]]
 * [[Package Filters]]
 * [[Caching]]
 * [[Rez GUI]]
 * [[Advanced Topics]]
-* [[Command Line Tools]]
-* [[Glossary]]
 * [[Troubleshooting]]
-* [[Misc]]
