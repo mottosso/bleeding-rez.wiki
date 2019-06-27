@@ -1,5 +1,13 @@
 Below you'll find a series of tutorials-by-example of increasing complexity, utilising more of Rez's functionality as we go, solving more and more specific problems.
 
+**Table of contents**
+
+- [1.0 Shortest Possible Example](#1.0-shortest-possible-example)
+- [1.1 Environment Variables](#1.1-environment-variables)
+- [1.2 Environment Paths](#1.2-environment-paths)
+- [1.3 Requirements](#1.3-requirements)
+- [1.4 Payload](#1.4-payload)
+
 <br>
 
 ### 1.0 Shortest Possible Example
