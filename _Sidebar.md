@@ -1,5 +1,7 @@
 Reproducible project environments for Windows, Linux and MacOS, written in and for Python 2.7-3.7+
 
+# Feel free to edit any of these pages
+
 * [[Bleeding Roadmap 2019]]
 
 **Table of Contents**
