@@ -5,6 +5,7 @@ Dynamic environment and software versioning framework.
 **Table of Contents**
 
 * [[Home]]
+* [[Quickstart]]
 * [[Getting Started]]
 * [[Basic Concepts]]
 * [[Shells]]
