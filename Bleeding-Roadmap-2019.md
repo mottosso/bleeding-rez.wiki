@@ -7,6 +7,7 @@ Notes on where Bleeding Rez is headed for 2019.
  Rez is currently too hard to get started with, both in terms of installation and initial use.
 
 - [ ] [**Improved adoption**](#adoption) - From 100 to 10,000 users, including extended use for e.g. projects
+- [ ] [**Extension-first**](#extensions) - Make extensions really easy to use, install and create, such that most functionality is opt-in, extensible and context-sensitive to your environment
 - [ ] [**Small studio-first**](#small-company) - Favour features relevant to small studios, with opt-in large studio support
 
 ### Sacrifices
@@ -69,3 +70,25 @@ Each of which commonplace amongst studios 100 heads or more. With the right push
 1. Project configuration
 2. Asset versioning
 3. Asset relationships (i.e. shot building, automation)
+
+### Extensions
+
+Rez currently contains a combination of low- and high-level features.
+
+**Low Level**
+
+- Package definition
+- Resolve a request for packages/versions
+- Establish an environment
+- Manage multiple package repositories
+- Copy packages
+- ...
+
+**High-level**
+
+- External package manager integration, `rez pip`
+- Convention for releases with Git version control
+- Builds with CMake
+- Builds with custom build system
+- Graphing `rez graph`
+- GUI
