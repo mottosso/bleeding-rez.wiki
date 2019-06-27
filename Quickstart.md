@@ -2,7 +2,7 @@ Below you'll find a series of tutorials-by-example of increasing complexity, uti
 
 <br>
 
-### 1.0 Shortest possible example
+### 1.0 Shortest Possible Example
 
 If you are entirely new to Rez, here's the quickest method of creating and using a new package from scratch. Type (or copy) these lines into your terminal, on either Windows, Linux or MacOS.
 
