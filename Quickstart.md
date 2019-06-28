@@ -91,7 +91,7 @@ This package will assign `"{root}"` to `PYTHONPATH`.
 $ rez build --install
 $ rez env mypackage
 > $ echo %PYTHONPATH%
-\\studioanima.local\main\common\tools\package\int\mypackage\1.2;\\studioanima.local\main\common\tools\package\int\mypackage\1.2\python
+\\server\packages\mypackage\1.2;\\server\packages\int\mypackage\1.2\python
 ```
 
 <br>
