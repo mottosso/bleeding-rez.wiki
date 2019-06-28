@@ -14,6 +14,8 @@ Rez can emit messages to an AMQP-compatible listener such as RabbitMQ whenever a
 
 We're going to create a Python script that listens for whenever a context is resolved.
 
+> Estimated time: 10 mins
+
 <table>
 <tr>
 <th>Process A - Consumer</th>
