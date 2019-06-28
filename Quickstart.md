@@ -2,14 +2,20 @@ Below you'll find a series of tutorials-by-example of increasing complexity, uti
 
 **Table of contents**
 
-- [1.0 Shortest Possible Example](#10-shortest-possible-example)
-- [1.1 Environment Variables](#11-environment-variables)
-- [1.2 Environment Paths](#12-environment-paths)
-- [1.3 Requirements](#13-requirements)
-- [1.4 Payload](#14-payload)
-- 1.5 Paths
-- 1.6 Releases
-- 1.7 Conflicts
+1. Introduction
+    - [1.0 Shortest Possible Example](#10-shortest-possible-example)
+    - [1.1 Environment Variables](#11-environment-variables)
+    - [1.2 Environment Paths](#12-environment-paths)
+    - [1.3 Requirements](#13-requirements)
+    - [1.4 Payload](#14-payload)
+    - 1.5 Paths (e.g. `REZ_PACKAGES_PATH` versus `REZ_LOCAL_PACKAGES_PATH`)
+    - 1.6 Releases (e.g. `--release` and CI)
+    - 1.7 Conflicts (e.g. how versions work)
+2. Packaging
+    - 2.0 System Software (e.g. Python and Git)
+    - 2.1 Production Configuration (e.g. ftrack and shotgun)
+    - 2.2 Asset Tracking (e.g. remote collaboration
+    - 2.3 Localisation
 
 <br>
 
