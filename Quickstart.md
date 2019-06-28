@@ -20,7 +20,6 @@ cd mypackage                              # Rez definition
 echo name = "mypackage" >> package.py     # Rez package name
 echo version = "1.0" >> package.py        # Rez package version
 echo build_command = False >> package.py  # Called on building package
-echo category = "int" >> package.py       # Subdirectory for release
 rez build --install                       # Build package
 rez env mypackage                         # Use package
 > $                                       # A new environment with your package
@@ -40,7 +39,6 @@ Most packages will modify their environment in some way.
 ```python
 name = "mypackage"
 version = "1.1"
-category = "int"
 build_command = False
 
 def commands():
@@ -72,7 +70,6 @@ A package can also modify paths, like `PATH` and `PYTHONPATH`, without removing 
 ```python
 name = "mypackage"
 version = "1.2"
-category = "int"
 build_command = False
 
 def commands():
@@ -112,7 +109,6 @@ touch mypackage2/package.py
 ```python
 name = "mypackage2"
 version = "1.0"
-category = "int"
 build_command = False
 requires = ["python-3", "mypackage-1.2"]
 ```
@@ -158,7 +154,6 @@ $ echo print("Hello World!") >> mymodule.py  # Python payload shipped alongside 
 ```python
 name = "mypackage"
 version = "1.3"
-category = "int"
 build_command = "python {root}/install.py"      # Run this command on `rez build`
 requires = ["python-3"]
 
