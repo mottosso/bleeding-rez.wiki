@@ -158,19 +158,17 @@ You can use any suitable client to RabbitMQ, in this guide we'll use `pika`.
 ```python
 import pika
 import json
-from datetime import datetime
 
 
 def on_resolve(ch, method, properties, body):
     payload = json.loads(body)
-    payload["time"] = datetime.now()
 
     try:
         context = payload["context"]
     except KeyError as e:
         print(" [x] Received %s" % body)
     else:
-        print(" [x] Context was {action} by {user} @ {host} at {time}".format(**payload))
+        print(" [x] Context was {action} by {user} @ {host}".format(**payload))
         print("     Packages:")
         for pkg in context["resolved_packages"]:
             print("     - %s" % pkg["variables"]["name"])
@@ -193,7 +191,7 @@ Now run it, like so.
 ```bash
 $ rez env pika python -- python consumer.py
  [*] Waiting for messages. To exit press CTRL+C
- [x] Context was created by manima @ toy at 2019-06-28 10:18:28.874900
+ [x] Context was created by manima @ toy
      Packages:
      - pika
      - platform
