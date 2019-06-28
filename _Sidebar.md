@@ -4,10 +4,14 @@ Reproducible software environments<br>for Windows, Linux and MacOS, written in a
 
 * [[Bleeding Roadmap 2019]]
 
+**Guides**
+
+* [[Quickstart]]
+* [[Tracking]]
+
 **Table of Contents**
 
 * [[Home]]
-* [[Quickstart]]
 * [[Getting Started]]
 * [[Basic Concepts]]
 * [[Shells]]
@@ -21,7 +25,6 @@ Reproducible software environments<br>for Windows, Linux and MacOS, written in a
 * [[Environment Variables]]
 * [[Releasing Packages]]
 * [[Command Line Tools]]
-* [[Tracking]]
 * [[Glossary]]
 * [[Misc]]
 
