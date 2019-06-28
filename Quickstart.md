@@ -7,6 +7,9 @@ Below you'll find a series of tutorials-by-example of increasing complexity, uti
 - [1.2 Environment Paths](#12-environment-paths)
 - [1.3 Requirements](#13-requirements)
 - [1.4 Payload](#14-payload)
+- 1.5 Paths
+- 1.6 Releases
+- 1.7 Conflicts
 
 <br>
 
@@ -197,4 +200,31 @@ $ rez build --install
 $ rez env mypackage
 > $ python -m mymodule
 Hello World!
+```
+
+### 1.5 Package Paths
+
+> TODO
+
+Rez finds packages similar to how Python does.
+
+```bash
+
+```
+
+### 1.6 Releasing Packages
+
+> TODO
+
+Whenever you run `rez build --install` you're installing packages onto your so-called "local packages path", defaulting to `~/packages`. Releasing a package means making it available to others.
+
+```bash
+$ rez build --install  # Private
+$ rez build --release  # Public
+```
+
+Released packages end up in `REZ_RELEASE_PACKAGES_PATH`.
+
+```bash
+$ echo %REZ_RELEASE_PACKAGES_PATH%
 ```
