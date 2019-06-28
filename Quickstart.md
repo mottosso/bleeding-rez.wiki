@@ -29,7 +29,7 @@ rez env mypackage                         # Use package
 ```
 
 - The `>` symbol means you are in a Rez "context".
-- Type `exit` to return to exit the environment.
+- Type `exit` to exit the environment.
 
 <br>
 
