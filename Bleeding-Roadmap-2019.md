@@ -5,8 +5,8 @@ Notes on where Bleeding Rez is headed for 2019.
 ```bash
 $ pip install rez                                 # Simplified installation
 $ rez install pipz yumz scoopz                    # Native package manager
-$ rez env scoopz -- install python git 7zip nano  # Utilise global repositories
-$ rez env python-3.7 pipz -- install PySide2      # 
+$ rez env scoopz -- install python git 7zip nano  # Utilise global repositories..
+$ rez env python-3.7 pipz -- install PySide2      # ..for both applications and libraries
 $ rez env PySide2                                 # 
 > $                                               # Profit
 ```
