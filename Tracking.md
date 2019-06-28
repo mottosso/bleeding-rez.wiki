@@ -25,7 +25,7 @@ We're going to create a Python script that listens for whenever a context is res
 ```bash
 $ rez env python-3 pika -- python consumer.py
  [*] Waiting for messages. To exit press CTRL+C
- [x] Context was created by manima @ toy at 2019-06-28 10:18:28.874900
+ [x] Context was created by manima @ toy
      Packages:
      - pika
      - platform
@@ -33,13 +33,13 @@ $ rez env python-3 pika -- python consumer.py
      - rez
      - python-3
 
- [x] Context was created by manima @ toy at 2019-06-28 10:29:54.920464
+ [x] Context was created by manima @ toy
      Packages:
      - platform
      - arch
      - python
 
- [x] Context was created by manima @ toy at 2019-06-28 10:32:48.921137
+ [x] Context was created by manima @ toy
      Packages:
      - platform
      - arch
