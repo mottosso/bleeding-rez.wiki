@@ -57,8 +57,8 @@ def commands():
 
 This package will assign `"Yes"` to MYVARIABLE.
 
-- `env` A global Python variable
-- `env["MYVARIABLE"]` - An environt variable
+- `env` A global Python variable representing the environment
+- `env["MYVARIABLE"]` - An environment variable
 - `env.MYVARIABLE` - This is also OK
 
 ```bash
