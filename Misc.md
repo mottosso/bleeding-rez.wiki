@@ -1,5 +1,3 @@
-Welcome to the bleeding-rez wiki!
-
 ### `alias()` on Windows with `cmd`
 
 - Utilises `doskey`, which works similar to `alias` on Linux
@@ -29,8 +27,9 @@ Rez runs in a shell like `cmd`, `powershell` and `bash` which spawns a Python pr
 
 ```python
 from rez import api
-api.wheel(install=["six"])
-context = api.env("python-3", "alita", "six")
+new_context = api.env("python-3", "alita", "six")
+current_context = api.context()
+loaded_context = api.context("mycontext.rxt")
 versions = api.search("maya")
 latest = next(versions)
 api.call("mayapy", context)
