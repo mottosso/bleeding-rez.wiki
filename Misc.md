@@ -46,3 +46,52 @@ api.call("mayapy", context)
 - FileSystemPackageResource
 - FileSystemVariantResource
 - Family
+
+<br>
+
+### Windows Gotchas
+
+You'll want to use a brutal `platform_map` for your Windows setup, because of stunts like this.
+
+**Machine A**
+
+```bash
+$ C:\Users\marcus\Desktop>systeminfo | findstr /B /C:"OS Name" /C:"OS Version"
+OS Name:                   Microsoft Windows 10 Pro
+OS Version:                10.0.17134 N/A Build 17134
+$ python
+>>> import platform
+>>> platform.platform()
+'Windows-8-6.2.9200'
+>>> from rez.utils.platform_ import platform_
+>>> platform_.os
+'windows-6.2.9200'
+```
+
+**Machine B**
+
+```bash
+$ C:\Users\marcus\Desktop>systeminfo | findstr /B /C:"OS Name" /C:"OS Version"
+OS Name:                   Microsoft Windows 10 Pro
+OS Version:                10.0.18362 N/A Build 18362
+$ python
+>>> import platform
+>>> platform.platform()
+'Windows-10-10.0.18362'
+>>> from rez.utils.platform_ import platform_
+>>> platform_.os
+'windows-10.0.18362.SP0'
+```
+
+**rezconfig.py**
+
+For a `platform_map`, try this one on for size. I'll make any modern version of Windows (8-10) into Windows 10.
+
+```py
+platform_map = {
+    "os": {
+        r"windows-6(.*)": r"windows-10",
+        r"windows-10(.*)": r"windows-10",
+    },
+}
+```
