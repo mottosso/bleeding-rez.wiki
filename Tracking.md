@@ -77,6 +77,23 @@ Let's go.
 
 <br>
 
+### Test
+
+Before we begin, let's have a closer look at what kind of data is emitted.
+
+```bash
+$env:REZ_CONTEXT_TRACKING_HOST="stdout"  # PowerShell
+export REZ_CONTEXT_TRACKING_HOST=stdout  # Bash
+set REZ_CONTEXT_TRACKING_HOST=stdout     # cmd
+```
+
+```bash
+$ rez env
+# Output printed here
+```
+
+<br>
+
 ### Start RabbitMQ
 
 Spin up a RabbitMQ instance using any means necessary. For this guide, we'll be using Docker.
