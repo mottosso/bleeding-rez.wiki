@@ -5,6 +5,10 @@
 - Does not carry across shell, e.g. `start`
 - Does not respect cmd.exe scope, e.g. `cmd /Q /K doskey python=c:\python27\python.exe $*` affects parent too
 
+### PowerShell
+
+- `--%` as argument bypasses interpretation of special characters from thereon out
+
 <br>
 
 ### Process Tree
