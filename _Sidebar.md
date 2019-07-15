@@ -15,6 +15,7 @@ Reproducible software environments<br>for Windows, Linux and MacOS, written in a
 * [[Getting Started]]
 * [[Basic Concepts]]
 * [[Shells]]
+* [[Patch]]
 * [[Configuring Rez]]
 * [[Package Commands]]
 * [[Package Definition Guide]]
