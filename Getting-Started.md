@@ -4,8 +4,7 @@
 
 ## Installation
 
-First, install Rez. Download the source, and from the source directory, run
-(with *DEST_DIR* replaced with your install location):
+First, install Rez
 
 ```bash
 $ pip install bleeding-rez --user
