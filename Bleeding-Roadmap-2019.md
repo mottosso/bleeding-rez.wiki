@@ -11,7 +11,19 @@ $ rez env PySide2                                 #
 > $                                               # Profit
 ```
 
+And Docker-like environment isolation.
+
+```bash
+$ export MY_VAR=1
+$ rez env
+> $ echo $MY_VAR
+$MY_VAR
+```
+
+Whereby the environment provided by Rez, without packages, is identical to the OS on first install.
+
 That is..
 
 - [ ] **Rez Core** - Facilitate third-party extensions, such as external package management and localisation
-- [ ] **Favour adoption** - First-use is critical to the success of Rez, and every first-time user is working on a small scale, in his home environment
+- [ ] **Favour Adoption** - First impressions are the most important, details can get worked out later
+- [ ] **Isolated Environment** - Only variables provided by packages become part of a resolve, to avoid "Works on My Machine"
