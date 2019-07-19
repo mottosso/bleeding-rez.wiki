@@ -13,6 +13,8 @@ $ rez env PySide2                                 #
 
 And Docker-like environment isolation.
 
+- https://github.com/mottosso/bleeding-rez/issues/36
+
 ```bash
 $ export MY_VAR=1
 $ rez env
@@ -22,7 +24,15 @@ $MY_VAR
 
 Whereby the environment provided by Rez, without packages, is identical to the OS on first install.
 
-That is..
+- https://github.com/mottosso/bleeding-rez/issues/71
+
+```bash
+rez env my_package --pre
+```
+
+Whereby `--pre` includes versions considered "pre-release", borrowing from `pip install --pre`.
+
+**Summary**
 
 - [ ] **Rez Core** - Facilitate third-party extensions, such as external package management and localisation
 - [ ] **Favour Adoption** - First impressions are the most important, details can get worked out later
