@@ -16,7 +16,7 @@ Reproducible software environments<br>for Windows, Linux and MacOS, written in a
 * [[Basic Concepts]]
 * [[Shells]]
 * [[Patch]]
-* [[Configuring Rez]]
+* [Configuring Rez](https://github.com/mottosso/bleeding-rez/blob/master/src/rez/rezconfig.py)
 * [[Package Commands]]
 * [[Package Definition Guide]]
 * [[Variants]]
