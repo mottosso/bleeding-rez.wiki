@@ -1,3 +1,11 @@
+# DEPRECATED
+
+- See https://github.com/mottosso/bleeding-rez/issues/88
+
+---
+
+<br>
+
 - [Overview](#overview)
 - [The rez-suite Tool](#the-rez-suite-tool)
 - [Suite Tools](#suite-tools)
